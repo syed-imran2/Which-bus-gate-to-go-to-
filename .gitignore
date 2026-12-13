@@ -1,6 +1,3 @@
-# challenge-provided data (large; contains checker fingerprints) and optional practice track
-data/
-practice/
 *.pdf
 __pycache__/
 *.pyc
