@@ -1,4 +1,3 @@
-*.pdf
 __pycache__/
 *.pyc
 # generator for the HTML page that is not part of the submission
