@@ -1,0 +1,9 @@
+# challenge-provided data (large; contains checker fingerprints) and optional practice track
+data/
+practice/
+*.pdf
+__pycache__/
+*.pyc
+# generator for the HTML page that is not part of the submission
+make_demo_html.py
+demo.html
